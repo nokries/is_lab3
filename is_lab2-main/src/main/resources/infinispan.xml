@@ -1,0 +1,47 @@
+<infinispan>
+    <cache-container>
+        <local-cache name="org.example.is_lab1.models.entity.BookCreature" statistics="true">
+            <encoding>
+                <key media-type="application/x-java-object"/>
+                <value media-type="application/x-java-object"/>
+            </encoding>
+            <expiration lifespan="600000" max-idle="300000"/>
+            <memory max-count="5000"/>
+        </local-cache>
+
+        <local-cache name="org.example.is_lab1.models.entity.MagicCity" statistics="true">
+            <encoding>
+                <key media-type="application/x-java-object"/>
+                <value media-type="application/x-java-object"/>
+            </encoding>
+            <expiration lifespan="600000" max-idle="300000"/>
+            <memory max-count="1000"/>
+        </local-cache>
+
+        <local-cache name="org.example.is_lab1.models.entity.Ring" statistics="true">
+            <encoding>
+                <key media-type="application/x-java-object"/>
+                <value media-type="application/x-java-object"/>
+            </encoding>
+            <expiration lifespan="600000" max-idle="300000"/>
+            <memory max-count="5000"/>
+        </local-cache>
+
+        <local-cache name="org.example.is_lab1.models.entity.Coordinates" statistics="true">
+            <encoding>
+                <key media-type="application/x-java-object"/>
+                <value media-type="application/x-java-object"/>
+            </encoding>
+            <expiration lifespan="600000" max-idle="300000"/>
+            <memory max-count="5000"/>
+        </local-cache>
+
+        <!-- регион временных меток обновления таблиц  -->
+        <local-cache name="default-update-timestamps-region">
+            <encoding>
+                <key media-type="application/x-java-object"/>
+                <value media-type="application/x-java-object"/>
+            </encoding>
+        </local-cache>
+    </cache-container>
+</infinispan>
